@@ -97,5 +97,4 @@ docker compose exec -T db sh -c 'psql -U "$POSTGRES_USER" -d "$POSTGRES_DB"' < q
 - Use database migrations (for example Alembic) instead of a single schema file.
 - Authentication, and pagination on the list endpoint.
 - Make customer emails unique ignoring case.
-- Make the sample-data timestamps safe in the first hours of a month (a few rows are `now() - 3 hours`, which falls into the previous month if loaded just after midnight on the 1st).
 - A small web page that creates and lists transfers using the API.
