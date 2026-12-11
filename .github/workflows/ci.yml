@@ -45,7 +45,7 @@ jobs:
         run: docker compose up -d --build --wait
       - name: Smoke test
         run: |
-          curl --fail --silent --retry 15 --retry-delay 2 --retry-connrefused localhost:8000/health
+          curl --fail --silent --retry 15 --retry-delay 2 --retry-connrefused --retry-all-errors localhost:8000/health
           echo
           curl --fail --silent -X POST localhost:8000/transfers \
             -H "Content-Type: application/json" \
